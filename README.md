@@ -6,7 +6,7 @@ Requires Node.js 18+.
     npm run build     # production build in dist/
     npm run preview   # serve the build
 
-VS Code: File > Open Folder > dayglass, then Terminal > New Terminal and run the commands above.
+VS Code: File > Open Folder > semcal, then Terminal > New Terminal and run the commands above.
 
 ## iPhone
 Deploy `dist/` to an HTTPS host at the domain root (Netlify, Vercel, Cloudflare Pages).
