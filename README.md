@@ -1,4 +1,4 @@
-# Dayglass
+# SEMCAL
 Requires Node.js 18+.
 
     npm install
